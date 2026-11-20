@@ -54,10 +54,10 @@
 
 /* --- Appearance, border and shadow reset: form elements, color pickers, switches, structural/stacking elements, items container --- */
 /* Basic form elements */
+button:not([class*="react-datepicker"], [class*="colorPickerSwatch"]),
 [class*="contextMenuNub_"],
 [class*="attachedCaretButtonContainer_"],
 [class*="addFriend_"],
-button:not([class*="react-datepicker"], [class*="colorPickerSwatch"]),
 /* Color pickers, glow and datepicker */
 [class*="colorPickerSwatch"],
 [class*="voiceChannelHighlightGlow"],
@@ -72,6 +72,7 @@ button:not([class*="react-datepicker"], [class*="colorPickerSwatch"]),
 /* --- Transparent backgrounds: form elements, structural/stacking elements, voice call UI --- */
 button:not([class*="react-datepicker"], [class*="colorPickerSwatch"]),
 [class*="contextMenuNub_"],
+[class*="attachedCaretButtonContainer_"],
 [class*="addFriend_"],
 [class*="voiceUser_"],
 [class*="voiceChannelHighlightGlow"] {
