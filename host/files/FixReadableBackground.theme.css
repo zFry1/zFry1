@@ -1,0 +1,37 @@
+/**
+ * @name FixReadableBackground
+ * @author zfrancesck1
+ * @version 1.0.0
+ * @description Merges panel-level overlay (chat/members/DM/sidebar) with full appMount photo blur. Excludes message text/markup and generic menus to avoid blurring links and text.
+ * @source https://github.com/zFry1
+ * @authorId 456195985404592149
+ */
+
+:root {
+    --readable-bg-brightness: 0.55;
+    --readable-overlay: rgba(0, 0, 0, 0.5);
+    /*--readable-bg-blur: 1.5px;*/
+    /*--readable-panel-blur: 1.5px;*/
+}
+.appMount__51fd7 {
+    background-image: none !important;
+    background-image: var(--background, var(--theme-background-image, var(--Chat-Background)));
+    /*filter: blur(var(--readable-bg-blur)) brightness(var(--readable-bg-brightness));*/
+}
+.tab_ve0N80,
+.sidebar_pog62O, .sidebar__5e434,
+.themed__9293f, .themed_ybUK7Z,
+.bar_c38106, .bar_3zSH5d,
+.tabBody__133bf, .tabBody_zrUwGA,
+.searchBar__5ec2f, .searchBar_wVFOQW,
+.scroller__53543, .scroller__28a87,
+[class*="addFriendInputWrapper_"],
+[class*="chatContent_"],
+[class*="chat_"],
+[class*="membersWrap_"],
+[class*="sidebarRegionScroller_"],
+[class*="contentRegion_"] {
+    background: var(--readable-overlay) !important;
+    backdrop-filter: blur(var(--readable-panel-blur));
+    -webkit-backdrop-filter: blur(var(--readable-panel-blur));
+}
