@@ -11,22 +11,15 @@
 /* === EXTREME PERFORMANCE MODE: CLEAN UI + NO ANIM/AA/BLUR - By zFrxncesck1 === */
 
 /* --- GLOBAL RESET: Disable transitions, animations, visual effects, and layout complexity --- */
-* {
+*, *::before, *::after {
   transition: none !important;
   backdrop-filter: none !important;
-  scroll-behavior: auto !important;
-  scroll-snap-type: none !important;
-  letter-spacing: normal !important;
-  mix-blend-mode: normal !important;
-  background-blend-mode: normal !important;
-  perspective: none !important;
   transform-style: flat !important;
   outline: none !important;
   text-decoration-skip-ink: none !important;
   hyphens: none !important;
   text-shadow: none !important;
   text-emphasis: none !important;
-  will-change: auto !important;
   image-rendering: -webkit-optimize-contrast !important;
   shape-rendering: crispEdges !important;
   text-rendering: optimizeSpeed !important;
@@ -99,7 +92,6 @@ div[class*="floatingNitroUpsell__"],
 [class*="marketingButtonBackgroundNew_"],
 [class*="listItem_"] > [class*="wrapper_"],
 [class*="streamQualityIndicator_"] [class*="liveIndicator_"],
-[class*="voiceUser"] [class*="avatarSpeaking"],
 [class*="animation_"],
 [aria-label*="onfetti"],
 [class*="confetti"],
@@ -107,7 +99,7 @@ span[class*="messageChipletContainerInner"],
 [class*="slayerGiftingPlayingGameButton"],
 [class*="depth-"],
 /* Hide chat input during fullscreen DM calls */
-body:has([class*="fullScreen_"]) [class*="form_"],
+body:has([class*="fullScreen_"]) form[class*="form_"],
 /* Hide background SVG */
 svg[viewBox="0 0 1000 1000"][preserveAspectRatio="none"],
 /* Sticker Button Suppression */
@@ -121,7 +113,7 @@ svg[viewBox="0 0 1000 1000"][preserveAspectRatio="none"],
 [class*="messageEffects_"],
 canvas[class*="effectsCanvas_"],
 /* Hide empty call tile (invite/activity placeholder) */
-[class*="singleUserRoot_"] {
+[class*="tile_"]:has(img[alt=""][src*="/assets/"]):not(:has(video)) {
   display: none !important;
 }
 
