@@ -99,7 +99,7 @@ span[class*="messageChipletContainerInner"],
 [class*="slayerGiftingPlayingGameButton"],
 [class*="depth-"],
 /* Hide chat input during fullscreen DM calls */
-body:has([class*="fullScreen_"]) form[class*="form_"],
+body:has([class*="fullScreen_"]) [class*="form_"],
 /* Hide background SVG */
 svg[viewBox="0 0 1000 1000"][preserveAspectRatio="none"],
 /* Sticker Button Suppression */
@@ -113,7 +113,7 @@ svg[viewBox="0 0 1000 1000"][preserveAspectRatio="none"],
 [class*="messageEffects_"],
 canvas[class*="effectsCanvas_"],
 /* Hide empty call tile (invite/activity placeholder) */
-[class*="tile_"]:has(img[alt=""][src*="/assets/"]):not(:has(video)) {
+[class*="singleUserRoot_"] {
   display: none !important;
 }
 
