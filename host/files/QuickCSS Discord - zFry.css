@@ -99,7 +99,7 @@ span[class*="messageChipletContainerInner"],
 [class*="slayerGiftingPlayingGameButton"],
 [class*="depth-"],
 /* Hide chat input during fullscreen DM calls */
-body:has([class*="fullScreen_"]) [class*="form_"],
+body:has([class*="fullScreen_"]) form[class*="form_"],
 /* Hide background SVG */
 svg[viewBox="0 0 1000 1000"][preserveAspectRatio="none"],
 /* Sticker Button Suppression */
