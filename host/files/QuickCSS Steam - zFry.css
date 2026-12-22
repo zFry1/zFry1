@@ -11,13 +11,12 @@
 /* STEAM PERFORMANCE CSS - By zFrxncesck1 */
 
 /* 1. GLOBAL RESET */
-* {
+*, *::before, *::after {
     scroll-behavior: auto !important;
     backdrop-filter: none !important;
     text-shadow: none !important;
     box-shadow: none !important;
     outline: none !important;
-    perspective: none !important;
     transform-style: flat !important;
     image-rendering: -webkit-optimize-contrast !important;
     shape-rendering: crispEdges !important;
@@ -64,11 +63,8 @@
 .SteamOverlayRoot, .OverlayMainDetail, [class*="GameOverlay"],
 [class*="overlay_container"], [class*="bottombar_BottomBarContainer"] {
     background-color: rgba(0,0,0,0.95) !important;
-    transform: none !important;
-    opacity: 1 !important;
 }
 
-[class*="SearchSuggestion"], [class*="Tooltip"] { opacity: 1 !important; }
 .inventory_item_rarity, .item_rarity_color { filter: none !important; }
 
 /* 6. HOVER */
