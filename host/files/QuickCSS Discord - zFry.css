@@ -90,7 +90,7 @@ img[class*="avatar"] {
 a[href="https://support.discord.com"],
 div[class*="floatingNitroUpsell__"],
 [class*="marketingButtonBackgroundNew_"],
-[class*="listItem_"] > [class*="wrapper_"],
+[class*="wrapper__"][class*="overlay__"] > [class*="item__"],
 [class*="streamQualityIndicator_"] [class*="liveIndicator_"],
 [class*="animation_"],
 [aria-label*="onfetti"],
