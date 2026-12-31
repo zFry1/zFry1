@@ -1,0 +1,31 @@
+name: Sync to Codeberg
+
+concurrency:
+  group: codeberg-sync
+  cancel-in-progress: true
+
+on:
+  push:
+  delete:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  codeberg:
+    if: github.repository == 'zFry1/zFry1'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Mirror repository to Codeberg
+        env:
+          TOKEN: ${{ secrets.CODEBERG_TOKEN }}
+        run: |
+          git push --force --prune \
+            "https://zFry1:${TOKEN}@codeberg.org/zFry1/zFry1.git" \
+            "refs/remotes/origin/*:refs/heads/*" \
+            "refs/tags/*:refs/tags/*"
